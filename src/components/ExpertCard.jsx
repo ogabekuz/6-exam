@@ -1,5 +1,5 @@
 import React from 'react';
-import { SocialMedia } from "../assets/socialMedia.svg";
+import { Socials } from '../assets/socials';
 
 export const ExpertCard = ({ expert }) => {
     return (
@@ -20,9 +20,8 @@ export const ExpertCard = ({ expert }) => {
                         {expert.role}
                     </p>
                     <div className="flex justify-center space-x-3">
-                        <a href={expert.socials.facebook} target="_blank" rel="noopener noreferrer" className="p-1 hover:opacity-75 transition-opacity duration-200">
-                            <SocialMedia />
-                        </a>
+                            <Socials />
+                        
                     </div>
                 </div>
             </div>

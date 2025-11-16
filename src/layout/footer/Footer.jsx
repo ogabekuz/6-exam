@@ -1,5 +1,5 @@
 import React from 'react'
-import SocialMedia from "../../assets/socialMedia.svg"
+import { Socials } from '../../assets/socials.jsx'
 import Logo from "../../assets/Logo.jsx"
 
 export const Footer = () => {
@@ -36,7 +36,7 @@ export const Footer = () => {
             </p>
             <div className='flex justify-center gap-4'>
               <a href='#' className='text-green-600 hover:text-green-700'>
-                <img src={SocialMedia} alt="icon" />
+                <Socials />
               </a>
             </div>
           </div>
